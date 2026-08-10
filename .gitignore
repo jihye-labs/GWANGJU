@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+
+# Reference drafts and rough crops kept locally, not required for the live site.
+outputs/
+assets/derived/
+
+# Local editor/runtime noise.
+.idea/
+.vscode/
+*.swp
